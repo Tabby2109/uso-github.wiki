@@ -114,7 +114,7 @@
 
 ![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen51.png)
 
-### Así se ve en Visual Studio Code, el conflicto y ahí uno decide si se queda con los cambios actuales (HU-2-development), con los cambios entrantes (HU-1-development) o con ambos
+### Uno debe decidir si se queda con los cambios actuales (HU-2-development), con los cambios entrantes (HU-1-development) o con ambos
 
 ### Así queda con aceptar ambos cambios
 
