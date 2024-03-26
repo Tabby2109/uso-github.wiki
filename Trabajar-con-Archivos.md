@@ -46,41 +46,41 @@
 
 ### GITHUB DESKTOP
 
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen37.png)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen55.png)
 
 ## Trabajo y creaciones de BRANCH 
 
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen38.png)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen37.png)
 
 ### Para el trabajo se deberá crear una Branch por cada HU
 
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen39.png)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen38.png)
 
 ### Se debe publicar la Branch para que se relacione correctamente al proyecto 
 
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen40.png)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen39.png)
 
 ### Se creará una copia de la rama principal de desarrollo en este caso main, se verá así 
 
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen41.jpg)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen40.jpg)
 
 ### Se agregan archivos a esta Branch y estos no interfieren con otras ramas
 
 ## Archivos en Branch HU-1-development
 
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen42.png)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen41.png)
 
 ## Archivos en Branch main
 
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen43.png)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen42.png)
 
 ### También se puede hacer una copia de una Branch en otra nueva
 
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen44.png)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen44.jpg)
 
 ### Quedando de la siguiente forma
 
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen45.jpg)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen45.png)
 
 ### Se pueden realizar merge entre branchs para cuando el proyecto vaya más avanzado y así unir todo el desarrollo del proyecto. Cuando esto sucede, si existen conflictos en los cambios, es decir en ambos se modificaron las mismas líneas de código, se abrirá un cuadro que indique los conflictos para así poder decidir con qué cambios se quedan.
 
@@ -88,44 +88,44 @@
 
 ### Código inicial en HU-2-development
 
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Image46.png)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen45.png)
 
 ### Modificación en HU-2-development
 
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen47.png)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Image46.png)
 
 ### Código inicial en HU-1-development
 
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen48.png)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen47.png)
 
 ### Modificación en HU-1-development
 
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen49.png)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen48.png)
 
 ## Cómo hacer merge
 
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen50.jpg)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen49.jpg)
 
 ### Cómo hubieron cambios en la misma línea del archivo aparece lo siguiente
 
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen51.png)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen50.png)
 
 ### Y se indica en qué archivo hay conflicto
 
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen52.png)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen51.png)
 
 ### Así se ve en Visual Studio Code, el conflicto y ahí uno decide si se queda con los cambios actuales (HU-2-development), con los cambios entrantes (HU-1-development) o con ambos
 
 ### Así queda con aceptar ambos cambios
 
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen53.png)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen52.png)
 
 ### Y los conflictos quedan resueltos
 
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen54.png)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen53.png)
 
 ### Luego se continua el merge y se hace el push al origin.
 
 ### Al abrir nuevamente el proyecto si otra persona a trabajado en él deben seleccionar la opción Fetch origin
 
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen55.png)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen54.png)
