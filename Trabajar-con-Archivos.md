@@ -88,7 +88,7 @@
 
 ### Código inicial en HU-2-development
 
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen46.png)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Image46.png)
 
 ### Modificación en HU-2-development
 
