@@ -1,4 +1,4 @@
-#Información creación Wiki
+# Información creación Wiki
 
 ![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen19.jpg)
 
