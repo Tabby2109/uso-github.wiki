@@ -8,16 +8,16 @@ Creación de labels (etiquetas)
 
 Existen algunos por defecto, pero se pueden agregar otros
 
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen10.png)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen10.jpg)
 
 En el proyecto se podrán usar principalmente: “Por implementar” – “En proceso” – “Terminado”. También se pueden usar las que vienen por defecto.
 
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen11.jpg)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen11.png)
 
 Creación de ISSUES para cada HU
 
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen12.png)
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen13.jpg)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen12.jpg)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen13.png)
 
 Modificar Label
 
