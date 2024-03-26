@@ -1,6 +1,6 @@
 Welcome to the uso-github wiki!
 
-Tutorial [Creación Repositorio](creacion-de-repositorio)
+Tutorial [Creación Repositorio](Creación-de-repositorio)
 
 Tutorial [README](readme)
 
