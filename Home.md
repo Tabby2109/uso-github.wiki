@@ -1,4 +1,4 @@
-Welcome to the uso-github wiki!
+Wiki 
 
 Tutorial [Creación Repositorio](Creación-de-repositorio)
 
