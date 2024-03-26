@@ -20,6 +20,6 @@
 
 ![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen25.png)
 
-![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Imagen26.png)
+![](https://github.com/Tabby2109/uso-github/blob/main/GITHUB/Image26.png)
 
 
