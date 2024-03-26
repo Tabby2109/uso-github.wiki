@@ -4,5 +4,7 @@ Tutorial [Creación Repositorio](Creación-de-repositorio)
 
 Tutorial [README](readme)
 
-Tutorial [Issues](issues)
+Tutorial [Issues](Issues)
+
+Tutorial [Wiki](Wiki)
 
